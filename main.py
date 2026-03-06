@@ -6,11 +6,11 @@ import matplotlib.pyplot as plt
 # Note: SAM 3 builds upon the sam2 package for promptable concept segmentation.
 # Depending on how the repository is structured, you typically import it like this:
 try:
-    from sam2.build_sam import build_sam2
-    from sam2.sam2_image_predictor import SAM2ImagePredictor
+    from sam3.build_sam import build_sam3
+    from sam3.sam3_image_predictor import SAM3ImagePredictor
     SAM3_AVAILABLE = True
 except ImportError:
-    print("Warning: SAM 2 / SAM 3 not currently installed in this environment.")
+    print("Warning: SAM 3 not currently installed in this environment.")
     SAM3_AVAILABLE = False
 
 def show_mask(mask, ax, random_color=False):
@@ -42,10 +42,10 @@ def main():
         return
 
     # In a real scenario, you'd specify the checkpoint path and model config here
-    # checkpoint = "./checkpoints/sam2_hiera_large.pt"
-    # model_cfg = "sam2_hiera_l.yaml"
-    # sam3_model = build_sam2(model_cfg, checkpoint)
-    # predictor = SAM2ImagePredictor(sam3_model)
+    # checkpoint = "./checkpoints/sam3_hiera_large.pt"
+    # model_cfg = "sam3_hiera_l.yaml"
+    # sam3_model = build_sam3(model_cfg, checkpoint)
+    # predictor = SAM3ImagePredictor(sam3_model)
     print("SAM 3 Initialization stub completed.")
     
     # predictor.set_image(image)

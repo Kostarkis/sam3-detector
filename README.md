@@ -19,9 +19,8 @@ This project is a setup for utilizing Meta's Segment Anything Model 3 (SAM 3) fo
    ```
 
 3. **Install SAM 3:**
-   SAM 3 leverages the SAM 2 architecture with modifications for concept prompting. Install it from the official meta repository.
    ```bash
-   pip install git+https://github.com/facebookresearch/segment-anything-2.git
+   pip install git+https://github.com/facebookresearch/sam3.git
    ```
 
 4. **Run Inference:**

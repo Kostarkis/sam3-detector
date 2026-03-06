@@ -3,4 +3,4 @@ torchvision>=0.18.1
 opencv-python
 numpy
 matplotlib
-sam-2 # Currently SAM 3 relies largely on sam2 package structure and additions for PCS. Will add explicit sam3 instructions if needed.
+
