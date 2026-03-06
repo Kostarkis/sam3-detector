@@ -1,6 +1,11 @@
-torch>=2.3.1
-torchvision>=0.18.1
+torch>=2.7.0
+torchvision
 opencv-python
 numpy
 matplotlib
-
+Pillow
+huggingface_hub
+einops
+decord
+pycocotools
+psutil
